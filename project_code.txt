@@ -1,0 +1,1281 @@
+﻿===== C:\Users\Public\flutter projects\first_news_app\.idea\modules.xml =====
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/first_news_app.iml" filepath="$PROJECT_DIR$/.idea/first_news_app.iml" />
+    </modules>
+  </component>
+</project>
+===== C:\Users\Public\flutter projects\first_news_app\.idea\workspace.xml =====
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="RunManager">
+    <configuration name="main.dart" type="FlutterRunConfigurationType" factoryName="Flutter">
+      <option name="filePath" value="$PROJECT_DIR$/lib/main.dart" />
+      <method v="2" />
+    </configuration>
+  </component>
+</project>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\debug\AndroidManifest.xml =====
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development. Specifically,
+         the Flutter tool needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\main\res\drawable\launch_background.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/white" />
+
+    <!-- You can insert your own image assets here -->
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item> -->
+</layer-list>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\main\res\drawable-v21\launch_background.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="?android:colorBackground" />
+
+    <!-- You can insert your own image assets here -->
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item> -->
+</layer-list>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\main\res\values\styles.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the process is starting when the OS's Dark Mode setting is off -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- Show a splash screen on the activity. Automatically removed when
+             the Flutter engine draws its first frame -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Theme applied to the Android Window as soon as the process has started.
+         This theme determines the color of the Android Window while your
+         Flutter UI initializes, as well as behind your Flutter UI while its
+         running.
+
+         This Theme is only used starting with V2 of Flutter's Android embedding. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\main\res\values-night\styles.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the process is starting when the OS's Dark Mode setting is on -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <!-- Show a splash screen on the activity. Automatically removed when
+             the Flutter engine draws its first frame -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Theme applied to the Android Window as soon as the process has started.
+         This theme determines the color of the Android Window while your
+         Flutter UI initializes, as well as behind your Flutter UI while its
+         running.
+
+         This Theme is only used starting with V2 of Flutter's Android embedding. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\main\AndroidManifest.xml =====
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:label="news"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+    </queries>
+</manifest>
+===== C:\Users\Public\flutter projects\first_news_app\android\app\src\profile\AndroidManifest.xml =====
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development. Specifically,
+         the Flutter tool needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
+===== C:\Users\Public\flutter projects\first_news_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json =====
+{
+  "images" : [
+    {
+      "size" : "20x20",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-20x20@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "20x20",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-20x20@3x.png",
+      "scale" : "3x"
+    },
+    {
+      "size" : "29x29",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-29x29@1x.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "29x29",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-29x29@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "29x29",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-29x29@3x.png",
+      "scale" : "3x"
+    },
+    {
+      "size" : "40x40",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-40x40@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "40x40",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-40x40@3x.png",
+      "scale" : "3x"
+    },
+    {
+      "size" : "60x60",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-60x60@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "60x60",
+      "idiom" : "iphone",
+      "filename" : "Icon-App-60x60@3x.png",
+      "scale" : "3x"
+    },
+    {
+      "size" : "20x20",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-20x20@1x.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "20x20",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-20x20@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "29x29",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-29x29@1x.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "29x29",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-29x29@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "40x40",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-40x40@1x.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "40x40",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-40x40@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "76x76",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-76x76@1x.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "76x76",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-76x76@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "83.5x83.5",
+      "idiom" : "ipad",
+      "filename" : "Icon-App-83.5x83.5@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "1024x1024",
+      "idiom" : "ios-marketing",
+      "filename" : "Icon-App-1024x1024@1x.png",
+      "scale" : "1x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\Contents.json =====
+{
+  "images" : [
+    {
+      "idiom" : "universal",
+      "filename" : "LaunchImage.png",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "LaunchImage@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "LaunchImage@3x.png",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\layout\news_layout.dart =====
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:news/modules/search/search_screen.dart';
+import 'package:news/shared/components/components.dart';
+import 'package:news/shared/network/remote/dio_helper.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../shared/cubit/states.dart';
+import '../shared/cubit/theme_cubit.dart';
+
+class NewsLayout extends StatelessWidget {
+  String? title;
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocConsumer<NewsCubit, NewsStates>(
+      listener: (BuildContext context, NewsStates state) {},
+      builder: (BuildContext context, NewsStates state) {
+        var cubit = NewsCubit.get(context);
+        return Scaffold(
+          appBar: AppBar(
+            title: Text('News App'),
+            actions: [
+              IconButton(
+                onPressed: () {
+                  navigateTo(context, SearchScreen());
+                },
+                icon: Icon(Icons.search),
+              ),
+              IconButton(
+                onPressed: () {
+                  AppCubit.get(context).changeThemeMode();
+                },
+                icon: Icon(Icons.brightness_4_outlined),
+              ),
+            ],
+          ),
+          bottomNavigationBar: BottomNavigationBar(
+            items: cubit.bottomItems,
+            currentIndex: cubit.currentIndex,
+            onTap: (index) {
+              cubit.changeBottomNav(index);
+            },
+          ),
+          body: cubit.screens[cubit.currentIndex],
+        );
+      },
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\modules\business\business_screen.dart =====
+import 'package:conditional_builder_null_safety/conditional_builder_null_safety.dart';
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:news/shared/cubit/states.dart';
+import 'package:news/shared/components/components.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+class BusinessScreen extends StatelessWidget {
+  Widget build(BuildContext context) {
+    return BlocConsumer<NewsCubit, NewsStates>(
+      listener: (context, state) {},
+      builder: (context, state) {
+        var businessList = NewsCubit.get(context).business;
+        return articleBuilder(businessList, context);
+      },
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\modules\science\science_screen.dart =====
+import 'package:conditional_builder_null_safety/conditional_builder_null_safety.dart';
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:news/shared/cubit/states.dart';
+import 'package:news/shared/components/components.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+class ScienceScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return BlocConsumer<NewsCubit, NewsStates>(
+      listener: (context, state) {},
+      builder: (context, state) {
+        var scienceList = NewsCubit.get(context).science;
+        return articleBuilder(scienceList, context);
+      },
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\modules\search\search_screen.dart =====
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:news/shared/cubit/states.dart';
+import 'package:news/shared/components/components.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+class SearchScreen extends StatelessWidget {
+  var searchController = TextEditingController();
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocConsumer<NewsCubit, NewsStates>(
+      listener: (context, state) {},
+      builder: (context, state) {
+        var list = NewsCubit.get(context).search;
+        return Scaffold(
+          appBar: AppBar(),
+          body: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.all(19.0),
+                child: defaultFormField(
+                  controller: searchController,
+                  type: TextInputType.text,
+                  label: 'Search',
+                  prefix: Icons.search,
+                  validate: (value) {
+                    if (value!.isEmpty) {
+                      return 'Search must not be empty';
+                    }
+                    return null;
+                  },
+                  onChange: (value) {
+                    NewsCubit.get(context).getSearch(value);
+                  },
+                ),
+              ),
+              Expanded(child: articleBuilder(list, context, isSearch: true)),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\modules\sports\sports_screen.dart =====
+import 'package:conditional_builder_null_safety/conditional_builder_null_safety.dart';
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:news/shared/cubit/states.dart';
+import 'package:news/shared/components/components.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+class SportsScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return BlocConsumer<NewsCubit, NewsStates>(
+      listener: (context, state) {},
+      builder: (context, state) {
+        var sportsList = NewsCubit.get(context).sports;
+        return articleBuilder(sportsList, context);
+      },
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\modules\web_view\web_view.dart =====
+import 'package:flutter/material.dart';
+import 'package:webview_flutter/webview_flutter.dart';
+
+class WebViewScreen extends StatelessWidget {
+  final String url;
+  WebViewScreen(this.url);
+  @override
+  Widget build(BuildContext context) {
+    final WebViewController webController = WebViewController()
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..loadRequest(Uri.parse(url));
+    return Scaffold(
+      appBar: AppBar(),
+      body: WebViewWidget(controller: webController),
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\components\components.dart =====
+import 'package:conditional_builder_null_safety/conditional_builder_null_safety.dart';
+import 'package:news/modules/web_view/web_view.dart';
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:flutter/material.dart';
+
+Widget defaultButton({
+  double width = double.infinity,
+  Color background = Colors.blue,
+  double radius = 15.0,
+  required Function function,
+  required String text,
+}) => Container(
+  width: width,
+  height: 40.0,
+  decoration: BoxDecoration(
+    borderRadius: BorderRadius.circular(radius),
+    color: background,
+  ),
+  child: MaterialButton(
+    onPressed: () {
+      function();
+    },
+    child: Text(
+      text.toUpperCase(),
+      style: TextStyle(color: Colors.white, fontSize: 25.0),
+    ),
+  ),
+);
+
+Widget defaultFormField({
+  required TextEditingController controller,
+  required TextInputType type,
+  required String label,
+  required IconData prefix,
+  required String? Function(String?) validate,
+  Function(String)? onChange,
+  Function(String)? onSubmit,
+  VoidCallback? onTap,
+  IconData? suffix,
+  Function? suffixPressed,
+  bool isPassword = false,
+}) => TextFormField(
+  controller: controller,
+  keyboardType: type,
+  obscureText: isPassword,
+  decoration: InputDecoration(
+    labelText: label,
+    prefixIcon: Icon(prefix),
+    suffixIcon: suffix != null
+        ? IconButton(
+            onPressed: () {
+              if (suffixPressed != null) suffixPressed();
+            },
+            icon: Icon(suffix),
+          )
+        : null,
+    border: OutlineInputBorder(),
+  ),
+  onChanged: onChange,
+  onTap: onTap,
+  onFieldSubmitted: onSubmit,
+  validator: validate,
+);
+
+Widget myDivider() => Padding(
+  padding: const EdgeInsetsDirectional.only(start: 30.0),
+  child: Container(
+    width: double.infinity,
+    height: 1.3,
+    color: Colors.grey[300],
+  ),
+);
+Widget buildArticleItem(article, context) => InkWell(
+  onTap: () {
+    navigateTo(context, WebViewScreen(article['url']));
+  },
+
+  child: Padding(
+    padding: const EdgeInsets.all(20.0),
+    child: Row(
+      children: [
+        Container(
+          height: 120.0,
+          width: 120.0,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(10.0),
+            image: DecorationImage(
+              fit: BoxFit.cover,
+              image: NetworkImage(
+                '${article['urlToImage'] ?? 'https://cdn.corporatefinanceinstitute.com/assets/marketing.jpeg'}',
+              ),
+            ),
+          ),
+        ),
+        SizedBox(width: 20.0),
+        Expanded(
+          child: Container(
+            height: 120.0,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Expanded(
+                  child: Text(
+                    '${article['title']}',
+                    maxLines: 3,
+                    overflow: TextOverflow.ellipsis,
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
+                ),
+                SizedBox(height: 7.0),
+                Text(
+                  '${article['publishedAt']}',
+                  style: TextStyle(color: Colors.grey, fontSize: 15.0),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ],
+    ),
+  ),
+);
+
+Widget articleBuilder(list, context, {isSearch = false}) => ConditionalBuilder(
+  condition: list.length > 0,
+  builder: (context) => ListView.separated(
+    physics: BouncingScrollPhysics(),
+    itemBuilder: (context, index) => buildArticleItem(list[index], context),
+    separatorBuilder: (context, index) => myDivider(),
+    itemCount: 15,
+  ),
+  fallback: (context) =>
+      isSearch ? Container() : Center(child: CircularProgressIndicator()),
+);
+
+void navigateTo(context, widget) =>
+    Navigator.push(context, MaterialPageRoute(builder: (context) => widget));
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\components\constants.dart =====
+// https://newsapi.org/v2/everything?q=tesla&apiKey=5f1c414a85e24141b1b7c1a56f2ae6b9
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\cubit\bloc_observer.dart =====
+import 'package:bloc/bloc.dart';
+
+class MyBlocObserver extends BlocObserver {
+  @override
+  void onCreate(BlocBase bloc) {
+    super.onCreate(bloc);
+    print('onCreate -- ${bloc.runtimeType}');
+  }
+
+  @override
+  void onChange(BlocBase bloc, Change change) {
+    super.onChange(bloc, change);
+    print('onChange -- ${bloc.runtimeType}, $change');
+  }
+
+  @override
+  void onError(BlocBase bloc, Object error, StackTrace stackTrace) {
+    print('onError -- ${bloc.runtimeType}, $error');
+    super.onError(bloc, error, stackTrace);
+  }
+
+  @override
+  void onClose(BlocBase bloc) {
+    super.onClose(bloc);
+    print('onClose -- ${bloc.runtimeType}');
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\cubit\cubit.dart =====
+import 'package:bloc/bloc.dart';
+import 'package:news/shared/cubit/states.dart';
+import 'package:news/modules/business/business_screen.dart';
+import 'package:news/modules/science/science_screen.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import '../../modules/sports/sports_screen.dart';
+import '../network/local/cache_helper.dart';
+import '../network/remote/dio_helper.dart';
+
+class NewsCubit extends Cubit<NewsStates> {
+  NewsCubit() : super(NewsInitialState());
+  static NewsCubit get(context) => BlocProvider.of(context);
+  int currentIndex = 0;
+  List<BottomNavigationBarItem> bottomItems = [
+    BottomNavigationBarItem(
+      icon: Icon(Icons.business_outlined),
+      label: 'Business',
+    ),
+    BottomNavigationBarItem(
+      icon: Icon(Icons.sports_soccer_rounded),
+      label: 'Sports',
+    ),
+    BottomNavigationBarItem(icon: Icon(Icons.science), label: 'Science'),
+  ];
+  void changeBottomNav(int index) {
+    currentIndex = index;
+    if (currentIndex == 2) {
+      getScience();
+    }
+    emit(NewsBottomNavBarState());
+  }
+
+  List<Widget> screens = [BusinessScreen(), SportsScreen(), ScienceScreen()];
+  List<dynamic> business = [];
+  void getBusiness() {
+    emit(GetBusinessLoadingState());
+    DioHelper.getData(
+          url: 'https://newsapi.org/v2/top-headlines',
+          query: {
+            'country': 'us',
+            'category': 'business',
+            'apiKey': '5f1c414a85e24141b1b7c1a56f2ae6b9',
+          },
+        )
+        .then((value) {
+          business = value.data['articles'];
+          print(business[0]['title']);
+          emit(GetBusinessSuccessState());
+        })
+        .catchError((error) {
+          print(error.toString());
+          emit(GetBusinessErrorState(error.toString()));
+        });
+  }
+
+  List<dynamic> sports = [];
+  void getSports() {
+    emit(GetSportsLoadingState());
+    DioHelper.getData(
+          url: 'https://newsapi.org/v2/top-headlines',
+          query: {
+            'country': 'us',
+            'category': 'sports',
+            'apiKey': '5f1c414a85e24141b1b7c1a56f2ae6b9',
+          },
+        )
+        .then((value) {
+          sports = value.data['articles'];
+          print(sports[0]['title']);
+          emit(GetSportsSuccessState());
+        })
+        .catchError((error) {
+          print(error.toString());
+          emit(GetSportsErrorState(error.toString()));
+        });
+  }
+
+  List<dynamic> science = [];
+  void getScience() {
+    emit(GetScienceLoadingState());
+    if (science.length == 0) {
+      DioHelper.getData(
+            url: 'https://newsapi.org/v2/top-headlines',
+            query: {
+              'country': 'us',
+              'category': 'science',
+              'apiKey': '5f1c414a85e24141b1b7c1a56f2ae6b9',
+            },
+          )
+          .then((value) {
+            science = value.data['articles'];
+            print(science[0]['title']);
+            emit(GetScienceSuccessState());
+          })
+          .catchError((error) {
+            print(error.toString());
+            emit(GetScienceErrorState(error.toString()));
+          });
+    } else {
+      emit(GetScienceSuccessState());
+    }
+  }
+
+  List<dynamic> search = [];
+  void getSearch(String value) {
+    emit(GetSearchLoadingState());
+    DioHelper.getData(
+          url: 'https://newsapi.org/v2/everything',
+          query: {'q': value, 'apiKey': '5f1c414a85e24141b1b7c1a56f2ae6b9'},
+        )
+        .then((value) {
+          search = value.data['articles'];
+          print(search[0]['title']);
+          emit(GetSearchSuccessState());
+        })
+        .catchError((error) {
+          print(error.toString());
+          emit(GetSearchErrorState(error.toString()));
+        });
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\cubit\states.dart =====
+abstract class NewsStates {}
+
+class NewsInitialState extends NewsStates {}
+
+class NewsBottomNavBarState extends NewsStates {}
+
+class GetBusinessLoadingState extends NewsStates {}
+
+class GetBusinessSuccessState extends NewsStates {}
+
+class GetBusinessErrorState extends NewsStates {
+  final String error;
+  GetBusinessErrorState(this.error);
+}
+
+class GetSportsLoadingState extends NewsStates {}
+
+class GetSportsSuccessState extends NewsStates {}
+
+class GetSportsErrorState extends NewsStates {
+  final String error;
+  GetSportsErrorState(this.error);
+}
+
+class GetScienceLoadingState extends NewsStates {}
+
+class GetScienceSuccessState extends NewsStates {}
+
+class GetScienceErrorState extends NewsStates {
+  final String error;
+  GetScienceErrorState(this.error);
+}
+
+class GetSearchLoadingState extends NewsStates {}
+
+class GetSearchSuccessState extends NewsStates {}
+
+class GetSearchErrorState extends NewsStates {
+  final String error;
+  GetSearchErrorState(this.error);
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\cubit\theme_cubit.dart =====
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:news/shared/cubit/theme_states.dart';
+import '../network/local/cache_helper.dart';
+
+class AppCubit extends Cubit<AppStates> {
+  AppCubit() : super(AppInitialState());
+  static AppCubit get(context) => BlocProvider.of(context);
+
+  bool isDark = false;
+  void changeThemeMode({bool? fromShared}) {
+    if (fromShared != null) {
+      isDark = fromShared;
+      emit(AppChangeThemeMode());
+    } else {
+      isDark = !isDark;
+    }
+    CacheHelper.putData(key: 'isDark', value: isDark).then((value) {
+      emit(AppChangeThemeMode());
+    });
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\cubit\theme_states.dart =====
+abstract class AppStates {}
+
+class AppInitialState extends AppStates {}
+
+class AppChangeThemeMode extends AppStates {}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\network\local\cache_helper.dart =====
+import 'package:shared_preferences/shared_preferences.dart';
+
+class CacheHelper {
+  static SharedPreferences? sharedPreferences;
+  static init() async {
+    sharedPreferences = await SharedPreferences.getInstance();
+  }
+
+  static Future<bool> putData({
+    required String key,
+    required bool value,
+  }) async {
+    return await sharedPreferences!.setBool(key, value);
+  }
+
+  static bool? getData({required String key}) {
+    return sharedPreferences!.getBool(key);
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\network\remote\dio_helper.dart =====
+import 'package:dio/dio.dart';
+
+class DioHelper {
+  static late Dio dio;
+  static init() {
+    dio = Dio(
+      BaseOptions(
+        baseUrl: 'https://newsapi.org/',
+        receiveDataWhenStatusError: true,
+      ),
+    );
+  }
+
+  static Future<Response> getData({
+    required String url,
+    required Map<String, dynamic> query,
+  }) async {
+    return await dio.get(url, queryParameters: query);
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\styles\colors.dart =====
+
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\styles\styles.dart =====
+
+===== C:\Users\Public\flutter projects\first_news_app\lib\shared\styles\themes.dart =====
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:hexcolor/hexcolor.dart';
+
+ThemeData darkTheme = ThemeData(
+  brightness: Brightness.dark,
+  useMaterial3: false,
+  primarySwatch: Colors.deepOrange,
+  floatingActionButtonTheme: FloatingActionButtonThemeData(
+    backgroundColor: Colors.deepOrange,
+    shape: CircleBorder(),
+  ),
+  appBarTheme: AppBarTheme(
+    systemOverlayStyle: SystemUiOverlayStyle(statusBarColor: Colors.black),
+    titleSpacing: 20.0,
+    actionsIconTheme: IconThemeData(color: Colors.white),
+    color: HexColor('333739'),
+    elevation: 0.0,
+    titleTextStyle: TextStyle(
+      fontWeight: FontWeight.bold,
+      fontSize: 27.0,
+      color: Colors.white,
+    ),
+  ),
+  bottomNavigationBarTheme: BottomNavigationBarThemeData(
+    type: BottomNavigationBarType.fixed,
+    selectedItemColor: Colors.deepOrangeAccent,
+    unselectedItemColor: Colors.grey,
+    elevation: 45.0,
+    backgroundColor: HexColor('333739'),
+  ),
+  scaffoldBackgroundColor: HexColor('333739'),
+  textTheme: TextTheme(
+    titleLarge: TextStyle(
+      color: Colors.white,
+      fontSize: 18.0,
+      fontWeight: FontWeight.w700,
+    ),
+  ),
+);
+ThemeData lightTheme = ThemeData(
+  brightness: Brightness.light,
+  useMaterial3: false,
+  primarySwatch: Colors.deepOrange,
+  scaffoldBackgroundColor: Colors.white,
+  floatingActionButtonTheme: FloatingActionButtonThemeData(
+    backgroundColor: Colors.deepOrange,
+    shape: CircleBorder(),
+  ),
+
+  appBarTheme: AppBarTheme(
+    systemOverlayStyle: SystemUiOverlayStyle(
+      statusBarColor: Colors.grey[300],
+      statusBarIconBrightness: Brightness.dark,
+    ),
+    titleSpacing: 20.0,
+    actionsIconTheme: IconThemeData(color: Colors.black54),
+    color: Colors.white,
+    elevation: 0.0,
+    titleTextStyle: TextStyle(
+      fontWeight: FontWeight.bold,
+      fontSize: 27.0,
+      color: Colors.black,
+    ),
+  ),
+  bottomNavigationBarTheme: BottomNavigationBarThemeData(
+    type: BottomNavigationBarType.fixed,
+    selectedItemColor: Colors.deepOrangeAccent,
+    unselectedItemColor: Colors.grey,
+    backgroundColor: Colors.white,
+    elevation: 45.0,
+  ),
+  textTheme: TextTheme(
+    titleLarge: TextStyle(
+      color: Colors.black,
+      fontSize: 18.0,
+      fontWeight: FontWeight.w700,
+    ),
+  ),
+);
+===== C:\Users\Public\flutter projects\first_news_app\lib\main.dart =====
+import 'package:bloc/bloc.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:hexcolor/hexcolor.dart';
+import 'package:news/shared/cubit/bloc_observer.dart';
+import 'package:news/shared/cubit/cubit.dart';
+import 'package:news/shared/cubit/states.dart';
+import 'package:news/shared/cubit/theme_cubit.dart';
+import 'package:news/shared/cubit/theme_states.dart';
+import 'package:news/shared/network/local/cache_helper.dart';
+import 'package:news/shared/network/remote/dio_helper.dart';
+import 'package:news/shared/styles/themes.dart';
+import 'layout/news_layout.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  Bloc.observer = MyBlocObserver();
+  DioHelper.init();
+  await CacheHelper.init();
+  bool? isDark = CacheHelper.getData(key: 'isDark');
+  runApp(MyApp(isDark));
+}
+
+class MyApp extends StatelessWidget {
+  final bool isDark;
+  MyApp(this.isDark);
+  @override
+  Widget build(BuildContext context) {
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider(
+          create: (BuildContext context) =>
+              AppCubit()..changeThemeMode(fromShared: isDark),
+        ),
+        BlocProvider(
+          create: (BuildContext context) => NewsCubit()
+            ..getBusiness()
+            ..getSports(),
+        ),
+      ],
+      child: BlocConsumer<AppCubit, AppStates>(
+        listener: (context, state) {},
+        builder: (context, state) {
+          return MaterialApp(
+            theme: lightTheme,
+            darkTheme: darkTheme,
+            themeMode: AppCubit.get(context).isDark
+                ? ThemeMode.dark
+                : ThemeMode.light,
+            debugShowCheckedModeBanner: false,
+            home: NewsLayout(),
+          );
+        },
+      ),
+    );
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json =====
+{
+  "images" : [
+    {
+      "size" : "16x16",
+      "idiom" : "mac",
+      "filename" : "app_icon_16.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "16x16",
+      "idiom" : "mac",
+      "filename" : "app_icon_32.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "32x32",
+      "idiom" : "mac",
+      "filename" : "app_icon_32.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "32x32",
+      "idiom" : "mac",
+      "filename" : "app_icon_64.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "128x128",
+      "idiom" : "mac",
+      "filename" : "app_icon_128.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "128x128",
+      "idiom" : "mac",
+      "filename" : "app_icon_256.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "256x256",
+      "idiom" : "mac",
+      "filename" : "app_icon_256.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "256x256",
+      "idiom" : "mac",
+      "filename" : "app_icon_512.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "512x512",
+      "idiom" : "mac",
+      "filename" : "app_icon_512.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "512x512",
+      "idiom" : "mac",
+      "filename" : "app_icon_1024.png",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}
+===== C:\Users\Public\flutter projects\first_news_app\test\widget_test.dart =====
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:news/main.dart';
+
+void main() {
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(MyApp(true));
+
+    // Verify that our counter starts at 0.
+    expect(find.text('0'), findsOneWidget);
+    expect(find.text('1'), findsNothing);
+
+    // Tap the '+' icon and trigger a frame.
+    await tester.tap(find.byIcon(Icons.add));
+    await tester.pump();
+
+    // Verify that our counter has incremented.
+    expect(find.text('0'), findsNothing);
+    expect(find.text('1'), findsOneWidget);
+  });
+}
+===== C:\Users\Public\flutter projects\first_news_app\web\manifest.json =====
+{
+    "name": "news",
+    "short_name": "news",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
+===== C:\Users\Public\flutter projects\first_news_app\analysis_options.yaml =====
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
+===== C:\Users\Public\flutter projects\first_news_app\pubspec.yaml =====
+name: news
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  bloc: ^9.0.0
+  flutter_bloc: ^9.1.0
+  dio: ^5.8.0+1
+  hexcolor: ^3.0.1
+  shared_preferences: ^2.5.2
+  webview_flutter: ^4.10.0
+  conditional_builder_null_safety: ^0.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

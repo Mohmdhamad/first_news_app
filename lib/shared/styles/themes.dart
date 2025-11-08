@@ -11,10 +11,7 @@ ThemeData darkTheme = ThemeData(
     shape: CircleBorder(),
   ),
   appBarTheme: AppBarTheme(
-    systemOverlayStyle: SystemUiOverlayStyle(
-      statusBarColor: Colors.black,
-
-    ),
+    systemOverlayStyle: SystemUiOverlayStyle(statusBarColor: Colors.black),
     titleSpacing: 20.0,
     actionsIconTheme: IconThemeData(color: Colors.white),
     color: HexColor('333739'),
@@ -55,7 +52,6 @@ ThemeData lightTheme = ThemeData(
     systemOverlayStyle: SystemUiOverlayStyle(
       statusBarColor: Colors.grey[300],
       statusBarIconBrightness: Brightness.dark,
-
     ),
     titleSpacing: 20.0,
     actionsIconTheme: IconThemeData(color: Colors.black54),

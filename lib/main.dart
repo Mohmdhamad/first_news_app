@@ -18,7 +18,7 @@ void main() async {
   DioHelper.init();
   await CacheHelper.init();
   bool? isDark = CacheHelper.getData(key: 'isDark');
-  runApp(MyApp(isDark!));
+  runApp(MyApp(isDark));
 }
 
 class MyApp extends StatelessWidget {
@@ -29,16 +29,13 @@ class MyApp extends StatelessWidget {
     return MultiBlocProvider(
       providers: [
         BlocProvider(
-          create:
-              (BuildContext context) =>
-                  AppCubit()..changeThemeMode(fromShared: isDark),
+          create: (BuildContext context) =>
+              AppCubit()..changeThemeMode(fromShared: isDark),
         ),
         BlocProvider(
-          create:
-              (BuildContext context) =>
-                  NewsCubit()
-                    ..getBusiness()
-                    ..getSports(),
+          create: (BuildContext context) => NewsCubit()
+            ..getBusiness()
+            ..getSports(),
         ),
       ],
       child: BlocConsumer<AppCubit, AppStates>(
@@ -47,8 +44,9 @@ class MyApp extends StatelessWidget {
           return MaterialApp(
             theme: lightTheme,
             darkTheme: darkTheme,
-            themeMode:
-                AppCubit.get(context).isDark ? ThemeMode.dark : ThemeMode.light,
+            themeMode: AppCubit.get(context).isDark
+                ? ThemeMode.dark
+                : ThemeMode.light,
             debugShowCheckedModeBanner: false,
             home: NewsLayout(),
           );

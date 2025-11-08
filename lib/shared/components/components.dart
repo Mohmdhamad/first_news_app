@@ -9,28 +9,23 @@ Widget defaultButton({
   double radius = 15.0,
   required Function function,
   required String text,
-}) =>
-    Container(
-      width: width,
-      height: 40.0,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(radius),
-        color: background,
-      ),
-      child: MaterialButton(
-        onPressed: () {
-          function();
-        },
-        child: Text(
-          text.toUpperCase(),
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 25.0,
-          ),
-        ),
-      ),
-    );
-
+}) => Container(
+  width: width,
+  height: 40.0,
+  decoration: BoxDecoration(
+    borderRadius: BorderRadius.circular(radius),
+    color: background,
+  ),
+  child: MaterialButton(
+    onPressed: () {
+      function();
+    },
+    child: Text(
+      text.toUpperCase(),
+      style: TextStyle(color: Colors.white, fontSize: 25.0),
+    ),
+  ),
+);
 
 Widget defaultFormField({
   required TextEditingController controller,
@@ -40,46 +35,43 @@ Widget defaultFormField({
   required String? Function(String?) validate,
   Function(String)? onChange,
   Function(String)? onSubmit,
-  VoidCallback? onTap ,
+  VoidCallback? onTap,
   IconData? suffix,
   Function? suffixPressed,
   bool isPassword = false,
-}) =>
-    TextFormField(
-      controller: controller,
-      keyboardType: type,
-      obscureText: isPassword,
-      decoration: InputDecoration(
-        labelText: label,
-        prefixIcon: Icon(prefix),
-        suffixIcon: suffix != null
-            ? IconButton(
-          onPressed: () {
-            if (suffixPressed != null) suffixPressed();
-          },
-          icon: Icon(suffix),
-        )
-            : null,
-        border: OutlineInputBorder(),
-      ),
-      onChanged: onChange,
-      onTap:onTap,
-      onFieldSubmitted: onSubmit,
-      validator: validate,
-    );
-
-Widget myDivider()=>Padding(
-  padding: const EdgeInsetsDirectional.only(
-    start: 30.0,
+}) => TextFormField(
+  controller: controller,
+  keyboardType: type,
+  obscureText: isPassword,
+  decoration: InputDecoration(
+    labelText: label,
+    prefixIcon: Icon(prefix),
+    suffixIcon: suffix != null
+        ? IconButton(
+            onPressed: () {
+              if (suffixPressed != null) suffixPressed();
+            },
+            icon: Icon(suffix),
+          )
+        : null,
+    border: OutlineInputBorder(),
   ),
+  onChanged: onChange,
+  onTap: onTap,
+  onFieldSubmitted: onSubmit,
+  validator: validate,
+);
+
+Widget myDivider() => Padding(
+  padding: const EdgeInsetsDirectional.only(start: 30.0),
   child: Container(
     width: double.infinity,
     height: 1.3,
     color: Colors.grey[300],
   ),
 );
-Widget buildArticleItem(article,context)=>InkWell(
-  onTap:(){
+Widget buildArticleItem(article, context) => InkWell(
+  onTap: () {
     navigateTo(context, WebViewScreen(article['url']));
   },
 
@@ -91,16 +83,16 @@ Widget buildArticleItem(article,context)=>InkWell(
           height: 120.0,
           width: 120.0,
           decoration: BoxDecoration(
-            borderRadius : BorderRadius.circular(10.0,),
+            borderRadius: BorderRadius.circular(10.0),
             image: DecorationImage(
               fit: BoxFit.cover,
-              image: NetworkImage('${article['urlToImage']??'https://cdn.corporatefinanceinstitute.com/assets/marketing.jpeg'}',
+              image: NetworkImage(
+                '${article['urlToImage'] ?? 'https://cdn.corporatefinanceinstitute.com/assets/marketing.jpeg'}',
               ),
             ),
           ),
-  
         ),
-        SizedBox(width: 20.0,),
+        SizedBox(width: 20.0),
         Expanded(
           child: Container(
             height: 120.0,
@@ -113,17 +105,14 @@ Widget buildArticleItem(article,context)=>InkWell(
                   child: Text(
                     '${article['title']}',
                     maxLines: 3,
-                    overflow:TextOverflow.ellipsis,
+                    overflow: TextOverflow.ellipsis,
                     style: Theme.of(context).textTheme.titleLarge,
                   ),
                 ),
-                SizedBox(height: 7.0,),
+                SizedBox(height: 7.0),
                 Text(
                   '${article['publishedAt']}',
-                  style: TextStyle(
-                      color: Colors.grey,
-                      fontSize: 15.0
-                  ),
+                  style: TextStyle(color: Colors.grey, fontSize: 15.0),
                 ),
               ],
             ),
@@ -134,20 +123,17 @@ Widget buildArticleItem(article,context)=>InkWell(
   ),
 );
 
-Widget articleBuilder(list,context,{isSearch = false})=> ConditionalBuilder(
+Widget articleBuilder(list, context, {isSearch = false}) => ConditionalBuilder(
   condition: list.length > 0,
-  builder: (context)=>ListView.separated(
+  builder: (context) => ListView.separated(
     physics: BouncingScrollPhysics(),
-    itemBuilder: (context,index)=>buildArticleItem(list[index],context),
-    separatorBuilder: (context,index)=>myDivider(),
+    itemBuilder: (context, index) => buildArticleItem(list[index], context),
+    separatorBuilder: (context, index) => myDivider(),
     itemCount: 15,
   ),
-  fallback: (context)=>isSearch ?Container():Center(child: CircularProgressIndicator()),
+  fallback: (context) =>
+      isSearch ? Container() : Center(child: CircularProgressIndicator()),
 );
 
-void navigateTo(context,widget)=>Navigator.push(
-  context,
-  MaterialPageRoute(
-    builder: (context) => widget,
-  ),
-);
+void navigateTo(context, widget) =>
+    Navigator.push(context, MaterialPageRoute(builder: (context) => widget));

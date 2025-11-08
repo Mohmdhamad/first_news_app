@@ -11,9 +11,7 @@ class WebViewScreen extends StatelessWidget {
       ..loadRequest(Uri.parse(url));
     return Scaffold(
       appBar: AppBar(),
-      body:WebViewWidget(
-          controller: webController,
-      ),
+      body: WebViewWidget(controller: webController),
     );
   }
 }
